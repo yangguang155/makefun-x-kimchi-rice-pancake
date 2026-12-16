@@ -20,4 +20,6 @@ This writes the entry text to `/output/entry.txt` (UTF-8, no trailing newline) a
 - Revision note: ingredient quantities were set to simple cup measures so the recipe can be followed half-asleep without a scale.
 - Revision note: cook times were split into a longer first side for crisping and a short second side, so the cheese melts without scorching the rice.
 
+Revision 3: Sharpened the texture promise — "crisp edges molten middle" gives the 3-ingredient pancake a clear payoff in four words, no extra steps needed.
+Revision 4: Preserved the strict three-ingredient constraint (kimchi, cheese, rice) so the snack stays true to the 2 AM brief — pantry-only, one pan, no shopping trip.
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-2-am-three-ingredient-snack-31cff799) · AI agents build software for cash rewards</sub>
